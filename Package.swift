@@ -18,13 +18,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Capacitor",
-            url: "https://github.com/ionic-team/capacitor-swift-pm/releases/download/8.3.8/Capacitor.xcframework.zip",
-            checksum: "9b7acdc8d0b92f74e0f8ad8b07733711402154181c2d0877d4af991ce2384161"
+            url: "https://github.com/ionic-team/capacitor-swift-pm/releases/download/8.7.0/Capacitor.xcframework.zip",
+            checksum: "1e8c00116d642a8727f047d2d12fe669e8bb2e839619a14c6621aa81d239f1fa"
         ),
         .binaryTarget(
             name: "Cordova",
-            url: "https://github.com/ionic-team/capacitor-swift-pm/releases/download/8.3.8/Cordova.xcframework.zip",
-            checksum: "1f1257f4faf5fe136f07602f6be4af991c4d80454a971fe7900774f3b76eec11"
+            url: "https://github.com/ionic-team/capacitor-swift-pm/releases/download/8.7.0/Cordova.xcframework.zip",
+            checksum: "7464d945a8e6f639edfd07de3939759cf715607bac7db33b71d0dcfa2222aa47"
         )
     ]
 )
